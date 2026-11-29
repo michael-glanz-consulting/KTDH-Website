@@ -10,25 +10,25 @@
 
   <style>
     /* Nur die neue KTDH-Rubrik; die bestehende styles.css bleibt unverändert. */
-    .kd-model { background:#fff; }
+    .kd-model { background:#fffdf7; }
     .kd-model .kd-intro { max-width:850px; line-height:1.75; }
-    .kd-model .kd-highline { display:inline-block; margin:14px 0 12px; padding:7px 12px; background:#e9f2f8; color:#173b5d; font-size:.86rem; font-weight:700; border-radius:4px; }
+    .kd-model .kd-highline { display:inline-block; margin:14px 0 12px; padding:7px 12px; background:#eee7d8; color:#204d44; font-size:.86rem; font-weight:700; border-radius:4px; }
     .kd-model .kd-example-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin:26px 0 32px; }
-    .kd-model .kd-example { background:#f4f7fa; border:1px solid #d4dfe8; overflow:hidden; border-radius:8px; }
+    .kd-model .kd-example { background:#f8f5ed; border:1px solid #d8cebb; overflow:hidden; border-radius:8px; }
     .kd-model .kd-example img { display:block; width:100%; height:270px; object-fit:cover; }
     .kd-model .kd-example-content { padding:22px 24px 25px; }
     .kd-model .kd-example h3 { margin:5px 0 9px; font-size:1.35rem; }
     .kd-model .kd-example p { margin:0 0 12px; line-height:1.65; }
-    .kd-model .kd-example .kd-meta { font-weight:700; color:#386388; text-transform:uppercase; font-size:.78rem; letter-spacing:.04em; }
-    .kd-model .kd-phases { padding-top:24px; border-top:1px solid #d6dfe7; }
+    .kd-model .kd-example .kd-meta { font-weight:700; color:#526b5c; text-transform:uppercase; font-size:.78rem; letter-spacing:.04em; }
+    .kd-model .kd-phases { padding-top:24px; border-top:1px solid #d8cebb; }
     .kd-model .kd-phases-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:22px 0 18px; }
-    .kd-model .kd-phase { padding:22px; background:#edf3f8; border-top:4px solid #245f92; border-radius:4px; }
-    .kd-model .kd-phase:nth-child(2) { border-color:#6e879d; }
-    .kd-model .kd-phase:nth-child(3) { border-color:#a9b8c5; }
-    .kd-model .kd-phase .kd-phase-id { font-size:.82rem; font-weight:700; letter-spacing:.04em; color:#245f92; }
-    .kd-model .kd-phase h4 { margin:8px 0 11px; color:#142b42; font-size:1.12rem; }
+    .kd-model .kd-phase { padding:22px; background:#eee7d8; border-top:4px solid #204d44; border-radius:4px; }
+    .kd-model .kd-phase:nth-child(2) { border-color:#8b6835; }
+    .kd-model .kd-phase:nth-child(3) { border-color:#b9aa90; }
+    .kd-model .kd-phase .kd-phase-id { font-size:.82rem; font-weight:700; letter-spacing:.04em; color:#204d44; }
+    .kd-model .kd-phase h4 { margin:8px 0 11px; color:#203d36; font-size:1.12rem; }
     .kd-model .kd-phase p { margin:0; line-height:1.6; }
-    .kd-model .kd-note { padding:17px 20px; margin:25px 0 0; border-left:4px solid #245f92; background:#f2f5f8; font-size:.95rem; line-height:1.6; }
+    .kd-model .kd-note { padding:17px 20px; margin:25px 0 0; border-left:4px solid #204d44; background:#f8f5ed; font-size:.95rem; line-height:1.6; }
     @media(max-width:800px) {
       .kd-model .kd-example-grid, .kd-model .kd-phases-grid { grid-template-columns:1fr; }
       .kd-model .kd-example img { height:auto; max-height:350px; }
@@ -37,12 +37,12 @@
     @media print { .kd-model .kd-example-grid { break-inside:avoid; } .kd-model .kd-example img { max-height:180px; } }
   
 /* Integration: scoped to the house entry; existing site styles remain. */
-.kd-entry{background:#f3f7fa}.kd-entry #kd-entry-title{max-width:900px;font-size:clamp(1.9rem,4vw,3rem);line-height:1.15}.kd-entry .lead{margin-bottom:26px}.kd-entry-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:stretch}.kd-entry-house{margin:0;align-self:center;min-width:0}.kd-entry-house svg{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #d4dfe8;background:#e9f0f5}.kd-entry-house figcaption{font-size:.86rem;color:#526b80;margin-top:9px}.kd-task-stack{display:grid;gap:16px}.kd-task{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:18px;background:white;border:1px solid #d4dfe8;border-radius:8px;align-items:center}.kd-task>img{width:130px;height:135px;object-fit:cover;border-radius:4px}.kd-task span{font-size:.75rem;font-weight:700;color:#386388;letter-spacing:.04em}.kd-task h2{font-size:1.35rem;line-height:1.3;margin:5px 0 8px}.kd-task p{font-size:.94rem;line-height:1.5;margin:0 0 14px}.kd-task .btn{font-size:.9rem}.kd-task .kd-flow-link{font-size:.86rem;line-height:1.4;margin:10px 0 0;color:#386388}.kd-flow-link a{font-weight:700;text-underline-offset:3px}.kd-entry-note{font-size:.88rem;color:#526b80;margin:16px 0 0;line-height:1.6}.kd-entry-details{margin-top:24px;padding:18px 0 0;border-top:1px solid #d4dfe8}.kd-entry-details summary{font-weight:700;color:#173b5d;cursor:pointer;line-height:1.5}.kd-entry-details .kd-model{background:transparent;padding:24px 0 0}.kd-entry-details h2{font-size:1.6rem}.kd-entry-details .kd-example img{height:200px}.kd-entry a:focus-visible,.kd-entry summary:focus-visible{outline:3px solid #bd8916;outline-offset:4px}#erlebniswelten .room-card:nth-child(3){outline:2px solid #245f92;outline-offset:-2px}#worklab,#erlebniswelten{scroll-margin-top:100px}.kd-anchor-legacy{display:block;position:relative;top:-100px;height:0;visibility:hidden;pointer-events:none}@media(max-width:900px){.kd-entry-grid{grid-template-columns:1fr}.kd-entry-house{max-width:760px}.kd-task-stack{grid-template-columns:1fr 1fr}.kd-task{grid-template-columns:1fr}.kd-task>img{width:100%;height:170px}}@media(max-width:600px){.kd-task-stack{grid-template-columns:1fr}.kd-task{grid-template-columns:100px minmax(0,1fr);gap:14px;padding:14px}.kd-task>img{width:100px;height:135px}.kd-task h2{font-size:1.15rem}.kd-task .btn{white-space:normal} }@media print{.kd-entry-details{display:block}.kd-entry-grid{grid-template-columns:1fr}.kd-task-stack{grid-template-columns:1fr 1fr}.kd-task{break-inside:avoid}}
+.kd-entry{background:#f8f5ed}.kd-entry #kd-entry-title{max-width:900px;font-size:clamp(1.9rem,4vw,3rem);line-height:1.15}.kd-entry .lead{margin-bottom:26px}.kd-entry-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:stretch}.kd-entry-house{margin:0;align-self:center;min-width:0}.kd-entry-house svg{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #d8cebb;background:#eee7d8}.kd-entry-house figcaption{font-size:.86rem;color:#617064;margin-top:9px}.kd-task-stack{display:grid;gap:16px}.kd-task{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:18px;background:white;border:1px solid #d8cebb;border-radius:8px;align-items:center}.kd-task>img{width:130px;height:135px;object-fit:cover;border-radius:4px}.kd-task span{font-size:.75rem;font-weight:700;color:#526b5c;letter-spacing:.04em}.kd-task h2{font-size:1.35rem;line-height:1.3;margin:5px 0 8px}.kd-task p{font-size:.94rem;line-height:1.5;margin:0 0 14px}.kd-task .btn{font-size:.9rem}.kd-task .kd-flow-link{font-size:.86rem;line-height:1.4;margin:10px 0 0;color:#526b5c}.kd-flow-link a{font-weight:700;text-underline-offset:3px}.kd-entry-note{font-size:.88rem;color:#617064;margin:16px 0 0;line-height:1.6}.kd-entry-details{margin-top:24px;padding:18px 0 0;border-top:1px solid #d8cebb}.kd-entry-details summary{font-weight:700;color:#204d44;cursor:pointer;line-height:1.5}.kd-entry-details .kd-model{background:transparent;padding:24px 0 0}.kd-entry-details h2{font-size:1.6rem}.kd-entry-details .kd-example img{height:200px}.kd-entry a:focus-visible,.kd-entry summary:focus-visible{outline:3px solid #8b6835;outline-offset:4px}#erlebniswelten .room-card:nth-child(3){outline:2px solid #204d44;outline-offset:-2px}#worklab,#erlebniswelten{scroll-margin-top:100px}.kd-anchor-legacy{display:block;position:relative;top:-100px;height:0;visibility:hidden;pointer-events:none}@media(max-width:900px){.kd-entry-grid{grid-template-columns:1fr}.kd-entry-house{max-width:760px}.kd-task-stack{grid-template-columns:1fr 1fr}.kd-task{grid-template-columns:1fr}.kd-task>img{width:100%;height:170px}}@media(max-width:600px){.kd-task-stack{grid-template-columns:1fr}.kd-task{grid-template-columns:100px minmax(0,1fr);gap:14px;padding:14px}.kd-task>img{width:100px;height:135px}.kd-task h2{font-size:1.15rem}.kd-task .btn{white-space:normal} }@media print{.kd-entry-details{display:block}.kd-entry-grid{grid-template-columns:1fr}.kd-task-stack{grid-template-columns:1fr 1fr}.kd-task{break-inside:avoid}}
 
   
-.kd-start{padding-top:42px;padding-bottom:38px;background:#fff}.kd-start h1{max-width:900px}.kd-start .lead{max-width:900px}.kd-concept-more{padding-bottom:32px}.kd-concept-more details>section{padding:24px 0}.kd-concept-more .container{width:100%;max-width:100%;padding-left:0;padding-right:0}
+.kd-start{padding-top:42px;padding-bottom:38px;background:#fffdf7}.kd-start h1{max-width:900px}.kd-start .lead{max-width:900px}.kd-concept-more{padding-bottom:32px}.kd-concept-more details>section{padding:24px 0}.kd-concept-more .container{width:100%;max-width:100%;padding-left:0;padding-right:0}
 
-.kd-group-task{font-size:.95rem;line-height:1.6;max-width:850px;margin:0 0 24px;color:#173b5d}
+.kd-group-task{font-size:.95rem;line-height:1.6;max-width:850px;margin:0 0 24px;color:#204d44}
 
 /* WorkLab-Start: alle fuenf Gewerke, unveraendertes Modellhaus */
 #worklab .kd-entry-house{align-self:start}
@@ -72,10 +72,10 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: #fff;
-  border: 1px solid #d4dfe8;
+  background: #fffdf7;
+  border: 1px solid #d8cebb;
   border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(28,56,78,.05);
+  box-shadow: 0 4px 16px rgba(80,63,38,.06);
 }
 #worklab .kd-entry-house svg {
   display: block;
@@ -104,10 +104,10 @@
   box-sizing: border-box;
   padding: 0;
   overflow: hidden;
-  background: #fff;
-  border: 1px solid #d4dfe8;
+  background: #fffdf7;
+  border: 1px solid #d8cebb;
   border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(28,56,78,.05);
+  box-shadow: 0 4px 16px rgba(80,63,38,.06);
 }
 #worklab .kd-task > img {
   display: block;
@@ -191,6 +191,59 @@
   #worklab .kd-task { break-inside: avoid; }
 }
 
+</style>
+
+<style id="ktdh-arbeitswelten-farbwelt">
+/* Gemeinsame Farbwelt der Unternehmensberatung und Arbeitswelten.
+   Nur Farben; die bestehende styles.css, Layout, Inhalte und Ziele bleiben erhalten. */
+:root {
+  --ktdh-creme: #f8f5ed;
+  --ktdh-beige: #eee7d8;
+  --ktdh-sand: #d8cebb;
+  --ktdh-karte: #fffdf7;
+  --ktdh-gruen: #204d44;
+  --ktdh-gruen-dunkel: #173c34;
+  --ktdh-text: #283d36;
+  --ktdh-muted: #52665c;
+  --ktdh-gold: #8b6835;
+  --ktdh-hell: #f2ecdf;
+}
+html, body { background:var(--ktdh-creme)!important; color:var(--ktdh-text)!important; }
+.site-header { background:var(--ktdh-creme)!important; border-color:var(--ktdh-sand)!important; color:var(--ktdh-gruen)!important; box-shadow:0 2px 12px rgba(80,63,38,.06)!important; }
+.site-header .nav-wrap, .site-header .nav { background:var(--ktdh-creme)!important; border-color:var(--ktdh-sand)!important; }
+.site-header .brand, .site-header .brand-text, .site-header .brand-text strong, .site-header .nav a:not(.btn), .site-header .menu-btn { color:var(--ktdh-gruen)!important; }
+.site-header .menu-btn { background:var(--ktdh-karte)!important; border-color:var(--ktdh-sand)!important; }
+.site-header .nav a:not(.btn):hover, .site-header .nav a:not(.btn):focus-visible { color:var(--ktdh-gold)!important; }
+main, .section-pad { background:var(--ktdh-creme)!important; border-color:var(--ktdh-sand)!important; color:var(--ktdh-text)!important; }
+main .kd-start { background:linear-gradient(110deg,var(--ktdh-beige),var(--ktdh-creme))!important; }
+main .alt, main .journey, main .section-pad.cta { background:var(--ktdh-beige)!important; color:var(--ktdh-text)!important; }
+main .kd-entry, main .kd-concept-more { background:var(--ktdh-creme)!important; }
+main .kd-model { background:var(--ktdh-karte)!important; }
+main .kd-entry-details .kd-model { background:transparent!important; }
+main h1, main h2, main h3, main h4, main .strong, main .kd-entry-details summary { color:var(--ktdh-gruen)!important; }
+main p, main li, main .lead, main .section-intro { color:var(--ktdh-text)!important; }
+main .eyebrow, main .eyebrow.light, main .step, main .kd-meta, main .kd-task span, main .kd-phase-id, main .journey-note, main .kd-entry-note, main .kd-entry-house figcaption, main .kd-flow-link { color:var(--ktdh-muted)!important; }
+main .step, main .journey-icon, main .card-body > span, main .kd-highline { background:var(--ktdh-beige)!important; color:var(--ktdh-gruen)!important; border-color:var(--ktdh-sand)!important; }
+main .quote-card, main .statement, main blockquote { background:var(--ktdh-hell)!important; color:var(--ktdh-gruen)!important; border-color:var(--ktdh-sand)!important; }
+main .quote-card strong, main .statement strong, main blockquote strong { color:var(--ktdh-gruen)!important; }
+main .room-card, main .journey-grid article, main .mini-grid > div, main .partner-grid > div, main .difference-grid > div, main .contact-box, main .kd-task, main .kd-entry-house, main .kd-example, main .media-card { background:var(--ktdh-karte)!important; color:var(--ktdh-text)!important; border-color:var(--ktdh-sand)!important; box-shadow:0 3px 14px rgba(80,63,38,.05)!important; }
+main .card-body { background:var(--ktdh-karte)!important; color:var(--ktdh-text)!important; }
+main .kd-phase, main .kd-note { background:var(--ktdh-hell)!important; color:var(--ktdh-text)!important; }
+main .kd-entry-details, main .kd-phases, main .kd-entry-house svg { border-color:var(--ktdh-sand)!important; }
+main .kd-entry-house svg { background:var(--ktdh-beige)!important; }
+main .kd-group-task { color:var(--ktdh-gruen)!important; }
+main .contact-box strong, main .contact-box span { color:var(--ktdh-text)!important; }
+main .facts li::marker { color:var(--ktdh-gold)!important; }
+#erlebniswelten .room-card:nth-child(3) { outline-color:var(--ktdh-gruen)!important; }
+a:not(.btn) { color:var(--ktdh-gruen)!important; }
+a:not(.btn):hover { color:var(--ktdh-gold)!important; }
+a.btn, button.btn { background:var(--ktdh-gruen)!important; border-color:var(--ktdh-gruen)!important; color:#fffdf7!important; box-shadow:none!important; }
+a.btn:hover, button.btn:hover { background:var(--ktdh-gruen-dunkel)!important; border-color:var(--ktdh-gruen-dunkel)!important; color:#fffdf7!important; }
+a.btn-outline, a.btn-ghost, button.btn-outline, button.btn-ghost { background:var(--ktdh-karte)!important; border-color:var(--ktdh-gruen)!important; color:var(--ktdh-gruen)!important; }
+a.btn-outline:hover, a.btn-ghost:hover, button.btn-outline:hover, button.btn-ghost:hover { background:var(--ktdh-hell)!important; color:var(--ktdh-gruen)!important; }
+footer { background:var(--ktdh-beige)!important; color:var(--ktdh-text)!important; border-color:var(--ktdh-sand)!important; }
+footer .footer-note, footer a { color:var(--ktdh-gruen)!important; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--ktdh-gold)!important; outline-offset:3px; }
 </style>
 </head>
 <body>
